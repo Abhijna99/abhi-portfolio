@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
